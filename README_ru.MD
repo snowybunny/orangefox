@@ -1,5 +1,5 @@
-[![English](https://img.shields.io/badge/lang-EN-555555)](README.MD)
-[![Русский](https://img.shields.io/badge/lang-RU-FF7139)](README_ru.MD)
+![Firefox 157+](https://img.shields.io/badge/Firefox-157%2B-FF7139?logo=firefoxbrowser&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-Only-FF7139)
 
 # Orangefox — оранжевая тема для Firefox
 
@@ -8,8 +8,8 @@
 На панели закладок отображаются только значки, а названия закладок появляются во всплывающих подсказках при наведении.
 
 ## Multilanguage README:
-![Firefox 157+](https://img.shields.io/badge/Firefox-157%2B-FF7139?logo=firefoxbrowser&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-Only-FF7139)
+[![English](https://img.shields.io/badge/lang-EN-555555)](README.MD)
+[![Русский](https://img.shields.io/badge/lang-RU-FF7139)](README_ru.MD)
 
 ## Возможности
 
