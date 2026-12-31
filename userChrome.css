@@ -1,11 +1,7 @@
 /*
- ▄██████ ██████▄  ██████▄  ███    ███ ███  ███
-▒▒▒▒     ▄▄▄  ▒▒▒ ▄▄▄  ▒▒▒ ▒▒▒    ▒▒▒ ▒▒▒▄ ▒▒▒
-▀██████▄ ███  ███ ███▄▀███ ███ ██ ███  ▀██████
-     ▒▒▒ ▒▒▒  ▒▒▒ ▒▒▒  ▒▒▒ ▒▒▒ ▒▒ ▒▒▒     ▄▒▒▒
-██████▀  ███  ███  ▀████▀   ▀██▀███▀  ██████▀ 
-https://github.com/snowybunny
+userChrome.css
 color theme and bookmarks for firefox 157
+made by https://github.com/snowybunny
 */
 
 @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"); /* only needed once */
