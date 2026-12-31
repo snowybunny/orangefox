@@ -8,8 +8,8 @@ A minimalist orange theme for Firefox 157: `userChrome.css` + `userContent.css`.
 The bookmarks toolbar displays icons only, with bookmark titles appearing in tooltips when hovering over them.
 
 ## Multilanguage README:
-[![English](https://img.shields.io/badge/lang-EN-FF7139)](README.MD)
-[![Русский](https://img.shields.io/badge/lang-RU-555555)](README_ru.MD)
+[![English](https://img.shields.io/badge/lang-EN-FF7139)](README.md)
+[![Русский](https://img.shields.io/badge/lang-RU-555555)](README_ru.md)
 
 ## Features
 

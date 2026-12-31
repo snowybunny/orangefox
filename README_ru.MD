@@ -7,9 +7,9 @@
 
 На панели закладок отображаются только значки, а названия закладок появляются во всплывающих подсказках при наведении.
 
-## Multilanguage README:
-[![English](https://img.shields.io/badge/lang-EN-555555)](README.MD)
-[![Русский](https://img.shields.io/badge/lang-RU-FF7139)](README_ru.MD)
+## Multilanguage README:https://github.com/snowybunny/orangefox/blob/main/README.md
+[![English](https://img.shields.io/badge/lang-EN-555555)](README.md)
+[![Русский](https://img.shields.io/badge/lang-RU-FF7139)](README_ru.md)
 
 ## Возможности
 
